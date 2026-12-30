@@ -2,7 +2,7 @@
 
 ## Hi, I'm Ilmar 👋
 
-I'm a Senior Software Engineer at [Stori](https://www.storicard.com/), a Mexican fintech, based in Tijuana. I design and build APIs and serverless services in Go and Python on AWS.
+I'm a Senior Software Engineer at [Stori](https://www.storicard.com/), a Mexican fintech, based in Tijuana. I design and build APIs and serverless services in Go and Python on AWS. At Stori I've worked across many teams, from the most widely used parts of the product to finance integrations and architecture.
 
 I like taking a problem from the first question to production, and I'm moving toward Forward Deployed Engineering: building next to the people who use it.
 
