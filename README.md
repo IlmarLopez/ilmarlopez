@@ -1,4 +1,4 @@
-<a href="https://ilmarlopez.com"><img src="card.svg" width="100%" alt="Senior Software Engineer. Go, Python, AWS. Tijuana, Mexico. ilmarlopez.com. Have something to build?" /></a>
+<a href="https://ilmarlopez.com"><img src="portrait.svg" width="100%" alt="A portrait that comes out of lines of code. Have something to build? Senior Software Engineer. Go, Python, AWS. ilmarlopez.com" /></a>
 
 ## Hi, I'm Ilmar 👋
 
